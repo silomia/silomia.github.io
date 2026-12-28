@@ -1,5 +1,18 @@
 # Journal des modifications
 
+## [2.0.11] - 2026-12-28
+
+Retrait des pages obsolètes "Outils pour Webdev". Réécritures de quelques paragraphes pour éclaircir certains sujets.  
+
+### Changé
+- `meditation-relaxation-seance-video.html`, réécriture de quelques paragraphes sur la méditation, la prière et la connexion au divin pour mieux les comprendre.  
+- Mise à jour des `dateModified` des fichiers html et sitemap.xml modifiés au 2027-01-01.   
+- Mise à jour des années du copyright à 2027. 
+
+### Retrait
+- `internet-se-proteger-des-pirates-et-hackers.html` , `internet-sauvegarde-backup-restauration-web-sql.html`, `internet-referencement-site-web.html` , `internet-debug-php-mysql.html` sont retirées du menu et de la page d'accueil, mais elles restent listées à la page `menu.html`.  
+
+
 ## [2.0.10] - 2026-09-15
 
 Simples détails et mises à jours mineures.  
